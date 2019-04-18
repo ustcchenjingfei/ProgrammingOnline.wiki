@@ -1,3 +1,3 @@
- # Welcome to the ProgrammingOnline wiki!
+ # **Welcome to the ProgrammingOnline wiki!**
 
-这是一个由图片转换为字符的小demo，用来练习Python再适合不过了。
+# **清醒时做事，糊涂时读书，大怒时睡觉，独处时思考。**
